@@ -1,57 +1,97 @@
-<h1 style="font-family: cursive; color: white; text-align: center;">Hello! I'm Tripti</h1>
+<h1 align="center">Hi 👋 I'm Tripti Verma</h1>
+<h3 align="center">Full Stack Developer | Backend & Real-Time Systems</h3>
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
+<div align="center">
+  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="120"/>
 </div>
 
-<div id="badges" align="center">
+<div align="center">
   <a href="https://www.linkedin.com/in/tripti-verma-68050122b/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Tripti%20Verma-blue?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="https://www.instagram.com/fr.tanyaaa/">
-    <img src="https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
-  </a>
-  <a href="https://twitter.com/tripti73860991">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
+  <a href="mailto:triptiverma.pvt@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail"/>
   </a>
 </div>
 
-<div id="views" align="center">
-  <img src="https://komarev.com/ghpvc/?username=tripti033&style=flat-square&color=blue" alt=""/>
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=tripti033&style=flat-square&color=blue"/>
 </div>
 
 ---
 
-## 🌟 About Me
+# 🚀 About Me
 
-Hi! I’m **Tripti Verma**, a final-year B.Tech student in Electronics and Communication Engineering with a specialization in Artificial Intelligence at **IGDTUW**.
+Hi! I'm **Tripti Verma**, a **Full-Stack Developer** passionate about building scalable backend systems, real-time dashboards, and intelligent web applications.
 
-🔧 I’m passionate about building scalable backend systems, creative web solutions, and AI-powered applications that make a real-world impact. From deploying production-ready APIs at **Fuelbuddy** to designing intelligent systems like an **AI-based Attendance System**, my work reflects a balance of **engineering excellence and artistic vision**.
+I enjoy working across the stack — from designing **robust APIs and backend workflows** to creating **interactive frontend dashboards** powered by real-time data.
 
-💡 **Tech Stack**  
-`Python` • `JavaScript` • `MySQL` • `HTML/CSS` • `React Native` • `Next.js` • `OpenCV` • `Google Cloud Platform`
-
-📊 **Highlights**  
-- 🧠 300+ LeetCode problems solved  
-- 📄 Research paper accepted at **ICACIT 2024**  
-- 🛠️ Built **Sketchbook Stories**, a Next.js portfolio for artwork  
-- 🤝 Led web development for MLSA-IGDTUW  
-- 🌱 Active contributor in open source and mentorship programs  
-
-🎨 In my free time, you’ll find me **sketching, painting**, or experimenting with digital art!
+Currently working on **energy monitoring systems, telemetry pipelines, and admin dashboards** using modern web technologies.
 
 ---
 
-## 📊 GitHub Stats
+# 🛠 Tech Stack
 
-![Tripti's GitHub Stats](https://github-readme-stats.vercel.app/api?username=tripti033&show_icons=true&theme=dark)
+### 💻 Languages
+`Python` • `JavaScript` • `SQL`
 
-## 💻 Most Used Languages
+### ⚙️ Backend
+`Node.js` • `GraphQL` • `Redis` • `MongoDB` • `PostgreSQL`
 
-![Tripti's Most Used Language](https://github-readme-stats.vercel.app/api/top-langs/?username=tripti033&layout=compact&theme=dark)
+### 🌐 Frontend
+`React` • `Next.js` • `HTML` • `CSS`
+
+### 📊 Data & Systems
+`InfluxDB` • `Modbus Telemetry` • `Real-time Dashboards`
+
+### ☁️ Tools & Platforms
+`Git` • `GitHub` • `Google Cloud` • `Figma`
 
 ---
 
-🌐 [Portfolio Website](https://jsxtripti.netlify.app/)  
-🖼️ [Sketchbook Stories](https://sketchbookstories.netlify.app/)  
-📫 Reach me at: tripti033bteceai21@igdtuw.ac.in  
+# 📌 Key Projects
+
+### ⚡ Industrial IoT Monitoring System
+Built a **real-time environmental monitoring system** using Raspberry Pi as an edge gateway.  
+Implemented MQTT messaging, InfluxDB time-series storage, and a Next.js dashboard with WebSocket-based real-time updates.
+
+### 🧠 Skin Cancer Classification (Deep Learning)
+Developed a deep learning model for dermoscopic skin cancer classification achieving **97%+ accuracy**.  
+Research accepted at **ICACIT 2024**.
+
+### 🎨 Sketchbook Stories
+A **Next.js portfolio platform** for sharing artwork and sketches.  
+Selected for **IEEE IGDTUW Open Source Week**.
+
+---
+
+# 🏆 Highlights
+
+• Solved **200+ DSA problems**  
+• **Research paper published – ICACIT 2024**  
+• Experience building **production APIs & dashboards**  
+• Passionate about **backend architecture & system design**
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=tripti033&show_icons=true&theme=dark"/>
+</p>
+
+# 💻 Most Used Languages
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tripti033&layout=compact&theme=dark"/>
+</p>
+
+---
+
+# 🌐 Links
+
+🌍 Portfolio: https://jsxtripti.netlify.app/  
+🎨 Sketchbook Stories: https://sketchbookstories.netlify.app/  
+💼 LinkedIn: https://www.linkedin.com/in/tripti-verma-68050122b/  
+
+📫 Email: triptiverma.pvt@gmail.com
