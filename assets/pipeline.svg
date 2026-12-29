@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">
+  <style>
+    .flow{stroke-dasharray:8 8;animation:flow .8s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-16}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="1200" height="270" rx="18" fill="#070b12"/>
+
+  <path class="flow" d="M220 80H260 M460 80H500 M700 80H740 M940 80H980" stroke="#39ff9c" stroke-width="4" fill="none"/>
+  <path class="flow" d="M600 120V170" stroke="#c4a7ff" stroke-width="4" fill="none"/>
+
+  <g fill="#0d1420" stroke="#22d3ee" stroke-width="2">
+    <rect x="20" y="40" width="200" height="80" rx="12"/>
+    <rect x="260" y="40" width="200" height="80" rx="12"/>
+    <rect x="500" y="40" width="200" height="80" rx="12"/>
+    <rect x="740" y="40" width="200" height="80" rx="12"/>
+    <rect x="980" y="40" width="200" height="80" rx="12"/>
+    <rect x="380" y="170" width="440" height="76" rx="12" stroke="#c4a7ff"/>
+  </g>
+
+  <g font-size="18" fill="#e6edf3">
+    <text x="120" y="76">Modbus</text><text x="360" y="76">Node.js</text>
+    <text x="600" y="76">InfluxDB + Redis</text><text x="840" y="76">GraphQL</text>
+    <text x="1080" y="76">Next.js</text><text x="600" y="202">AI Root-Cause Assistant</text>
+  </g>
+  <g font-size="14" fill="#7d8da1">
+    <text x="120" y="100">raw telemetry</text><text x="360" y="100">parse + ingest</text>
+    <text x="600" y="100">store + pub/sub</text><text x="840" y="100">API layer</text>
+    <text x="1080" y="100">live dashboards</text><text x="600" y="228">Python · FastAPI · RAG · Ollama</text>
+  </g>
+</svg>
